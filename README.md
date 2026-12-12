@@ -2,7 +2,7 @@
 
 A transparent, dictionary-based scorer that labels each word of a Taglish text as **English (E)**, **Tagalog (T)**, **Both (B)** or **Other (O)**. It accompanies the paper:
 
-> Juan Miguel J. Bawagan III. *Word-Level Language Identification for Tagalog-English Code-Switched Reddit Comments.* Submitted to ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), 2026.
+> Juan Miguel J. Bawagan. *Word-Level Language Identification for Tagalog-English Code-Switched Reddit Comments.* Submitted to ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP), 2026.
 
 On a held-out sample of 1,264 words from r/Philippines comments, labelled by three annotators (Fleiss' kappa 0.943), the scorer agrees with the majority label at strict Cohen's kappa 0.880 and gives the wrong language on 0.5% of English or Tagalog words. See the paper for the full evaluation.
 

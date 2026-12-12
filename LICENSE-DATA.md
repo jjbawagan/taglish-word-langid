@@ -2,7 +2,7 @@
 
 The files `english_wordlist.txt`, `tagalog_wordlist.txt`, `tagalog_wordlist_ud.txt` and `collision_table.tsv` are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International** licence (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
-Copyright (c) 2026 Juan Miguel J. Bawagan III, for the selection, filtering and hand-made additions.
+Copyright (c) 2026 Juan Miguel J. Bawagan, for the selection, filtering and hand-made additions.
 
 ## Sources and attribution
 
